@@ -16,6 +16,7 @@ or a claim that the fused path wins on every shape.
 |---|---|
 | vLLM | [vLLM #60618](https://github.com/vllm-project/vllm/pull/60618) and [vLLM #65920](https://github.com/vllm-project/vllm/pull/65920) |
 | SGLang | [SGLang #47469](https://github.com/sgl-project/sglang/pull/47469) | 
+
 **vLLM:** FP8 indexer, 32/64 index heads, top-k 512/1024/2048 on SM100.
 Use the PR branch until it is merged. It keeps the
 `VLLM_USE_FUSED_MQA_TOPK` integration and provides GPU-only recovery.
