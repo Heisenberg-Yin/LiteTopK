@@ -12,11 +12,10 @@ respective frameworks and supported workloads. Their PRs report benchmarks
 on different GPUs and models; the numbers are not a head-to-head comparison
 or a claim that the fused path wins on every shape.
 
-| Framework | Implementation | Integration status (2026-11-14) | Accuracy |
-|---|---|---|---|
-| vLLM | [vLLM #65920](https://github.com/vllm-project/vllm/pull/65920) | Proposed vLLM integration; PR open, not yet merged | No accuracy loss observed in the reported evaluations; GPU-only recovery handles candidate underflow/overflow. |
-| SGLang | [SGLang #47469](https://github.com/sgl-project/sglang/pull/47469) | Merged into SGLang on 2026-11-11; opt-in | Slight accuracy loss is possible; see the reported results below. |
-
+| Framework | Implementation 
+|---|---|
+| vLLM | [vLLM #60618](https://github.com/vllm-project/vllm/pull/60618) and [vLLM #65920](https://github.com/vllm-project/vllm/pull/65920) |
+| SGLang | [SGLang #47469](https://github.com/sgl-project/sglang/pull/47469) | 
 **vLLM:** FP8 indexer, 32/64 index heads, top-k 512/1024/2048 on SM100.
 Use the PR branch until it is merged. It keeps the
 `VLLM_USE_FUSED_MQA_TOPK` integration and provides GPU-only recovery.
